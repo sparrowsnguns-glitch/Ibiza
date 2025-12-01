@@ -1,0 +1,242 @@
+/* =========================================================
+    DESIGN SYSTEM
+========================================================= */
+
+:root {
+    --sand: #EFE6D9;
+    --beige: #F8F4EE;
+    --tan: #D5C4B1;
+    --champagne: #C6B9A6;
+    --earth: #A89785;
+    --gold: #CBB89D;
+    --white: #FFFFFF;
+
+    --text-dark: #3A3A3A;
+    --text-muted: #6F6F6F;
+
+    --radius-card: 32px;
+    --radius-pill: 40px;
+
+    --shadow-soft: 0 8px 40px rgba(0,0,0,0.06);
+    --shadow-ultra: 0 12px 60px rgba(0,0,0,0.08);
+
+    --space-xxl: 120px;
+    --space-xl: 80px;
+    --space-lg: 60px;
+    --space-md: 32px;
+    --space-sm: 16px;
+}
+
+body {
+    margin: 0;
+    font-family: Inter, sans-serif;
+    background: var(--beige);
+    color: var(--text-dark);
+}
+
+
+/* =========================================================
+    HERO
+========================================================= */
+
+.hero {
+    height: 100vh;
+    background: linear-gradient(180deg, var(--sand), var(--beige));
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+}
+
+/* Subtle grain texture */
+.grain {
+    pointer-events: none;
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    opacity: 0.14;
+    background-image: url("data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADAAAAAwCAAAAACR6R2yAAAA..."); /* trimmed */
+}
+
+.logo {
+    font-family: Cormorant, serif;
+    font-size: 1.8rem;
+    letter-spacing: 2px;
+    margin-bottom: 20px;
+}
+
+.logo span {
+    color: var(--earth);
+}
+
+.hero h1 {
+    font-family: Cormorant, serif;
+    font-size: 3.6rem;
+    margin: 0;
+}
+
+.subtitle {
+    color: var(--text-muted);
+    margin: 16px 0 40px;
+    font-size: 1.1rem;
+}
+
+
+/* CTA */
+.cta {
+    padding: 16px 42px;
+    border-radius: var(--radius-pill);
+    border: none;
+    cursor: pointer;
+    font-size: 1rem;
+    letter-spacing: 0.5px;
+    background: var(--earth);
+    color: white;
+    transition: 0.3s ease;
+}
+
+.cta:hover {
+    transform: translateY(-4px);
+    background: #8b7767;
+}
+
+.cta.secondary {
+    background: var(--champagne);
+}
+
+.cta.whatsapp {
+    background: #25d366;
+}
+
+
+/* =========================================================
+    SECTIONS
+========================================================= */
+
+.section {
+    padding: var(--space-xxl) 5%;
+    text-align: center;
+}
+
+h2 {
+    font-family: Cormorant, serif;
+    font-size: 2.6rem;
+    margin-bottom: 20px;
+}
+
+.text-lg {
+    max-width: 700px;
+    margin: 0 auto 60px;
+    color: var(--text-muted);
+}
+
+
+/* =========================================================
+    ICON ROW
+========================================================= */
+
+.icon-row {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.icon-card {
+    padding: 14px 28px;
+    background: var(--white);
+    border-radius: var(--radius-pill);
+    box-shadow: var(--shadow-soft);
+    font-size: 0.95rem;
+    transition: 0.3s;
+}
+
+.icon-card:hover {
+    transform: translateY(-4px);
+}
+
+
+/* =========================================================
+    QUIZ CARD
+========================================================= */
+
+.quiz-card {
+    background: var(--white);
+    padding: 60px;
+    max-width: 600px;
+    margin: auto;
+    border-radius: var(--radius-card);
+    box-shadow: var(--shadow-ultra);
+}
+
+
+/* =========================================================
+    GRID LAYOUT
+========================================================= */
+
+.grid-4 {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 28px;
+}
+
+
+/* =========================================================
+    BENEFITS + RESULTS
+========================================================= */
+
+.benefit-card,
+.result-card {
+    background: var(--white);
+    padding: 40px;
+    border-radius: var(--radius-card);
+    box-shadow: var(--shadow-soft);
+    transition: 0.3s ease;
+}
+
+.benefit-card:hover,
+.result-card:hover {
+    transform: translateY(-6px);
+}
+
+.tag {
+    color: var(--earth);
+    font-size: 0.9rem;
+}
+
+
+/* =========================================================
+    BOOKING
+========================================================= */
+
+.booking-card {
+    background: var(--white);
+    padding: 50px;
+    border-radius: var(--radius-card);
+    max-width: 500px;
+    margin: auto;
+    box-shadow: var(--shadow-ultra);
+}
+
+.booking-card input {
+    width: 100%;
+    padding: 16px 20px;
+    border-radius: 12px;
+    border: 1px solid #ddd;
+    margin-bottom: 20px;
+}
+
+
+/* =========================================================
+    FOOTER
+========================================================= */
+
+footer {
+    padding: 40px;
+    text-align: center;
+    font-size: 0.85rem;
+    color: var(--text-muted);
+    background: var(--beige);
+}
